@@ -1,0 +1,7 @@
+{
+  "name": "LA Fitness Newark",
+  "description": "Official website for LA Fitness Newark - South Orange Ave. Join today for premium fitness amenities including pool, basketball, and group classes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
